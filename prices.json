@@ -1,282 +1,282 @@
 {
-  "asOf": "2026-12-04T11:09:33.289Z",
+  "asOf": "2026-12-05T03:43:30.845Z",
   "base": "USD",
   "fx": {
     "USD": 1,
-    "TRY": 50.9924,
-    "EUR": 0.926183,
-    "GBP": 0.773335,
-    "DKK": 6.9229
+    "GBP": 0.769941,
+    "EUR": 0.923361,
+    "TRY": 50.9624,
+    "DKK": 6.9018
   },
   "quotes": {
-    "SMR": {
-      "symbol": "SMR",
-      "name": "NuScale Power",
-      "currency": "USD",
-      "price": 3.91,
-      "change": 0.66,
-      "changePct": 20.31,
-      "date": "2026-12-03"
-    },
     "OKLO": {
       "symbol": "OKLO",
       "name": "Oklo Inc.",
       "currency": "USD",
-      "price": 22.72,
-      "change": 3.25,
-      "changePct": 16.69,
-      "date": "2026-12-03"
+      "price": 19.76,
+      "change": -1.09,
+      "changePct": -5.23,
+      "date": "2026-12-04"
     },
     "GEV": {
       "symbol": "GEV",
       "name": "GE Vernova",
       "currency": "USD",
-      "price": 841.39,
-      "change": 126.39,
-      "changePct": 17.68,
-      "date": "2026-12-03"
+      "price": 785.17,
+      "change": 49.86,
+      "changePct": 6.78,
+      "date": "2026-12-04"
     },
     "VRT": {
       "symbol": "VRT",
       "name": "Vertiv Holdings",
       "currency": "USD",
-      "price": 205.54,
-      "change": 32.17,
-      "changePct": 18.56,
-      "date": "2026-12-03"
+      "price": 191.54,
+      "change": 12.83,
+      "changePct": 7.18,
+      "date": "2026-12-04"
+    },
+    "SMR": {
+      "symbol": "SMR",
+      "name": "NuScale Power",
+      "currency": "USD",
+      "price": 3.56,
+      "change": 0.08,
+      "changePct": 2.3,
+      "date": "2026-12-04"
     },
     "BWXT": {
       "symbol": "BWXT",
       "name": "BWX Technologies",
       "currency": "USD",
-      "price": 131.97,
-      "change": 18.42,
-      "changePct": 16.22,
-      "date": "2026-12-03"
-    },
-    "ONDS": {
-      "symbol": "ONDS",
-      "name": "Ondas Holdings",
-      "currency": "USD",
-      "price": 4.45,
-      "change": 0.55,
-      "changePct": 14.1,
-      "date": "2026-12-03"
-    },
-    "AVAV": {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "currency": "USD",
-      "price": 108.66,
-      "change": 17.29,
-      "changePct": 18.92,
-      "date": "2026-12-03"
+      "price": 131.03,
+      "change": 14.46,
+      "changePct": 12.4,
+      "date": "2026-12-04"
     },
     "KTOS": {
       "symbol": "KTOS",
       "name": "Kratos Defense",
       "currency": "USD",
-      "price": 32.15,
-      "change": 3.2,
-      "changePct": 11.05,
-      "date": "2026-12-03"
+      "price": 30.89,
+      "change": 0.5,
+      "changePct": 1.65,
+      "date": "2026-12-04"
     },
-    "RHM": {
-      "symbol": "RHM",
-      "name": "Rheinmetall AG",
-      "currency": "EUR",
-      "price": 789,
-      "change": -2.1,
-      "changePct": -0.27,
+    "AVAV": {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "currency": "USD",
+      "price": 104.06,
+      "change": 8.28,
+      "changePct": 8.64,
       "date": "2026-12-04"
     },
     "PLTR": {
       "symbol": "PLTR",
       "name": "Palantir Technologies",
       "currency": "USD",
-      "price": 181.77,
-      "change": 18.18,
-      "changePct": 11.11,
-      "date": "2026-12-03"
+      "price": 177.92,
+      "change": 5.75,
+      "changePct": 3.34,
+      "date": "2026-12-04"
     },
-    "MSFT": {
-      "symbol": "MSFT",
-      "name": "Microsoft Corp.",
+    "ONDS": {
+      "symbol": "ONDS",
+      "name": "Ondas Holdings",
       "currency": "USD",
-      "price": 467.11,
-      "change": -22.82,
-      "changePct": -4.66,
-      "date": "2026-12-03"
+      "price": 4.34,
+      "change": 0.24,
+      "changePct": 5.85,
+      "date": "2026-12-04"
     },
-    "AMZN": {
-      "symbol": "AMZN",
-      "name": "Amazon.com Inc.",
-      "currency": "USD",
-      "price": 258.78,
-      "change": 14.35,
-      "changePct": 5.87,
-      "date": "2026-12-03"
-    },
-    "NVDA": {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corp.",
-      "currency": "USD",
-      "price": 150.57,
-      "change": 1.27,
-      "changePct": 0.85,
-      "date": "2026-12-03"
-    },
-    "GOOGL": {
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "currency": "USD",
-      "price": 291.71,
-      "change": 18.61,
-      "changePct": 6.81,
-      "date": "2026-12-03"
+    "RHM": {
+      "symbol": "RHM",
+      "name": "Rheinmetall AG",
+      "currency": "EUR",
+      "price": 800.2,
+      "change": 9.1,
+      "changePct": 1.15,
+      "date": "2026-12-04"
     },
     "AAPL": {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "currency": "USD",
-      "price": 346.85,
-      "change": -8.73,
-      "changePct": -2.46,
-      "date": "2026-12-03"
+      "price": 345.87,
+      "change": -12.67,
+      "changePct": -3.53,
+      "date": "2026-12-04"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "currency": "USD",
+      "price": 285.39,
+      "change": 10.43,
+      "changePct": 3.79,
+      "date": "2026-12-04"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp.",
+      "currency": "USD",
+      "price": 138.81,
+      "change": -11.68,
+      "changePct": -7.76,
+      "date": "2026-12-04"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "currency": "USD",
+      "price": 254.52,
+      "change": 0.4,
+      "changePct": 0.16,
+      "date": "2026-12-04"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp.",
+      "currency": "USD",
+      "price": 450,
+      "change": -42.85,
+      "changePct": -8.69,
+      "date": "2026-12-04"
     },
     "META": {
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "price": 627.51,
-      "change": 17.62,
-      "changePct": 2.89,
-      "date": "2026-12-03"
-    },
-    "TSLA": {
-      "symbol": "TSLA",
-      "name": "Tesla Inc.",
-      "currency": "USD",
-      "price": 424.76,
-      "change": 44.62,
-      "changePct": 11.74,
-      "date": "2026-12-03"
-    },
-    "AMD": {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "currency": "USD",
-      "price": 490.43,
-      "change": 84.4,
-      "changePct": 20.79,
-      "date": "2026-12-03"
+      "price": 625.7,
+      "change": -3.26,
+      "changePct": -0.52,
+      "date": "2026-12-04"
     },
     "AVGO": {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "currency": "USD",
-      "price": 344.08,
-      "change": 43.22,
-      "changePct": 14.37,
-      "date": "2026-12-03"
+      "price": 317.18,
+      "change": 4.84,
+      "changePct": 1.55,
+      "date": "2026-12-04"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "Tesla Inc.",
+      "currency": "USD",
+      "price": 410.65,
+      "change": 10.65,
+      "changePct": 2.66,
+      "date": "2026-12-04"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "currency": "USD",
+      "price": 451.14,
+      "change": 26.6,
+      "changePct": 6.27,
+      "date": "2026-12-04"
     },
     "NFLX": {
       "symbol": "NFLX",
       "name": "Netflix Inc.",
       "currency": "USD",
-      "price": 59.78,
-      "change": 0.37,
-      "changePct": 0.62,
-      "date": "2026-12-03"
-    },
-    "ARM": {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "currency": "USD",
-      "price": 179.63,
-      "change": 18.12,
-      "changePct": 11.22,
-      "date": "2026-12-03"
+      "price": 57.98,
+      "change": -2.95,
+      "changePct": -4.84,
+      "date": "2026-12-04"
     },
     "TSM": {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "price": 376.05,
-      "change": 33.71,
-      "changePct": 9.85,
-      "date": "2026-12-03"
+      "price": 358.41,
+      "change": 5.07,
+      "changePct": 1.43,
+      "date": "2026-12-04"
     },
-    "JPM": {
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
+    "ARM": {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
       "currency": "USD",
-      "price": 320.91,
-      "change": 4.17,
-      "changePct": 1.32,
-      "date": "2026-12-03"
+      "price": 161.39,
+      "change": -10.16,
+      "changePct": -5.92,
+      "date": "2026-12-04"
     },
     "V": {
       "symbol": "V",
       "name": "Visa Inc.",
       "currency": "USD",
-      "price": 430.33,
-      "change": 5.94,
-      "changePct": 1.4,
-      "date": "2026-12-03"
+      "price": 430.97,
+      "change": 1.41,
+      "changePct": 0.33,
+      "date": "2026-12-04"
     },
-    "SPY": {
-      "symbol": "SPY",
-      "name": "SPDR S&P 500 ETF",
+    "JPM": {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
       "currency": "USD",
-      "price": 739.18,
-      "change": 22.48,
-      "changePct": 3.14,
-      "date": "2026-12-03"
+      "price": 317.85,
+      "change": -5.11,
+      "changePct": -1.58,
+      "date": "2026-12-04"
     },
     "DIS": {
       "symbol": "DIS",
       "name": "Walt Disney Co.",
       "currency": "USD",
-      "price": 129.95,
-      "change": 4.35,
-      "changePct": 3.46,
-      "date": "2026-12-03"
+      "price": 130.03,
+      "change": 2.79,
+      "changePct": 2.19,
+      "date": "2026-12-04"
     },
-    "QQQ": {
-      "symbol": "QQQ",
-      "name": "Invesco QQQ Trust",
+    "SPY": {
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF",
       "currency": "USD",
-      "price": 672.16,
-      "change": 38.23,
-      "changePct": 6.03,
-      "date": "2026-12-03"
-    },
-    "SIE": {
-      "symbol": "SIE",
-      "name": "Siemens AG",
-      "currency": "EUR",
-      "price": 266.2,
-      "change": 13.6,
-      "changePct": 5.38,
+      "price": 728.08,
+      "change": -0.24,
+      "changePct": -0.03,
       "date": "2026-12-04"
     },
     "KO": {
       "symbol": "KO",
       "name": "Coca-Cola Co.",
       "currency": "USD",
-      "price": 94.85,
-      "change": -2.74,
-      "changePct": -2.81,
-      "date": "2026-12-03"
+      "price": 95.72,
+      "change": -1.68,
+      "changePct": -1.72,
+      "date": "2026-12-04"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "currency": "USD",
+      "price": 654.41,
+      "change": 3.42,
+      "changePct": 0.53,
+      "date": "2026-12-04"
+    },
+    "SIE": {
+      "symbol": "SIE",
+      "name": "Siemens AG",
+      "currency": "EUR",
+      "price": 267.8,
+      "change": 15.2,
+      "changePct": 6.02,
+      "date": "2026-12-04"
     },
     "MC": {
       "symbol": "MC",
       "name": "LVMH",
       "currency": "EUR",
-      "price": 398.8,
-      "change": 3.05,
-      "changePct": 0.77,
+      "price": 396.65,
+      "change": 0.9,
+      "changePct": 0.23,
       "date": "2026-12-04"
     }
   }
