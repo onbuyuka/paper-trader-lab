@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-25T02:41:42.136Z",
+  "asOf": "2026-12-26T02:29:30.820Z",
   "base": "USD",
   "fx": {
     "USD": 1,
-    "GBP": 0.782289,
-    "EUR": 0.934405,
-    "TRY": 51.6097,
-    "DKK": 6.9831
+    "GBP": 0.781494,
+    "EUR": 0.93423,
+    "TRY": 51.6098,
+    "DKK": 6.9838
   },
   "quotes": {
     "OKLO": {
@@ -18,15 +18,6 @@
       "changePct": 2.47,
       "date": "2026-12-24"
     },
-    "SMR": {
-      "symbol": "SMR",
-      "name": "NuScale Power",
-      "currency": "USD",
-      "price": 3.03,
-      "change": 0.35,
-      "changePct": 13.06,
-      "date": "2026-12-24"
-    },
     "VRT": {
       "symbol": "VRT",
       "name": "Vertiv Holdings",
@@ -36,15 +27,6 @@
       "changePct": -2.51,
       "date": "2026-12-24"
     },
-    "GEV": {
-      "symbol": "GEV",
-      "name": "GE Vernova",
-      "currency": "USD",
-      "price": 813.74,
-      "change": 8.54,
-      "changePct": 1.06,
-      "date": "2026-12-24"
-    },
     "BWXT": {
       "symbol": "BWXT",
       "name": "BWX Technologies",
@@ -52,6 +34,24 @@
       "price": 141.05,
       "change": 7.96,
       "changePct": 5.98,
+      "date": "2026-12-24"
+    },
+    "SMR": {
+      "symbol": "SMR",
+      "name": "NuScale Power",
+      "currency": "USD",
+      "price": 3.03,
+      "change": 0.35,
+      "changePct": 13.06,
+      "date": "2026-12-24"
+    },
+    "GEV": {
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "currency": "USD",
+      "price": 813.74,
+      "change": 8.54,
+      "changePct": 1.06,
       "date": "2026-12-24"
     },
     "KTOS": {
@@ -108,6 +108,15 @@
       "changePct": 4.64,
       "date": "2026-12-24"
     },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "currency": "USD",
+      "price": 274.21,
+      "change": 14.78,
+      "changePct": 5.7,
+      "date": "2026-12-24"
+    },
     "NVDA": {
       "symbol": "NVDA",
       "name": "NVIDIA Corp.",
@@ -115,6 +124,24 @@
       "price": 141.83,
       "change": 4.06,
       "changePct": 2.95,
+      "date": "2026-12-24"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "currency": "USD",
+      "price": 345.67,
+      "change": 16.94,
+      "changePct": 5.15,
+      "date": "2026-12-24"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp.",
+      "currency": "USD",
+      "price": 466.63,
+      "change": 27.43,
+      "changePct": 6.25,
       "date": "2026-12-24"
     },
     "TSLA": {
@@ -144,6 +171,15 @@
       "changePct": -5.14,
       "date": "2026-12-24"
     },
+    "META": {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "currency": "USD",
+      "price": 736.89,
+      "change": 33.09,
+      "changePct": 4.7,
+      "date": "2026-12-24"
+    },
     "NFLX": {
       "symbol": "NFLX",
       "name": "Netflix Inc.",
@@ -153,40 +189,22 @@
       "changePct": 8.45,
       "date": "2026-12-24"
     },
-    "AAPL": {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
+    "ARM": {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
       "currency": "USD",
-      "price": 345.67,
-      "change": 16.94,
-      "changePct": 5.15,
+      "price": 184.79,
+      "change": -7.81,
+      "changePct": -4.06,
       "date": "2026-12-24"
     },
-    "MSFT": {
-      "symbol": "MSFT",
-      "name": "Microsoft Corp.",
+    "KO": {
+      "symbol": "KO",
+      "name": "Coca-Cola Co.",
       "currency": "USD",
-      "price": 466.63,
-      "change": 27.43,
-      "changePct": 6.25,
-      "date": "2026-12-24"
-    },
-    "AMZN": {
-      "symbol": "AMZN",
-      "name": "Amazon.com Inc.",
-      "currency": "USD",
-      "price": 274.21,
-      "change": 14.78,
-      "changePct": 5.7,
-      "date": "2026-12-24"
-    },
-    "META": {
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "currency": "USD",
-      "price": 736.89,
-      "change": 33.09,
-      "changePct": 4.7,
+      "price": 94.07,
+      "change": 1.28,
+      "changePct": 1.38,
       "date": "2026-12-24"
     },
     "TSM": {
@@ -207,15 +225,6 @@
       "changePct": 3.52,
       "date": "2026-12-24"
     },
-    "SPY": {
-      "symbol": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "currency": "USD",
-      "price": 740.23,
-      "change": 21.09,
-      "changePct": 2.93,
-      "date": "2026-12-24"
-    },
     "V": {
       "symbol": "V",
       "name": "Visa Inc.",
@@ -225,31 +234,13 @@
       "changePct": 5.61,
       "date": "2026-12-24"
     },
-    "ARM": {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
+    "SPY": {
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF",
       "currency": "USD",
-      "price": 184.79,
-      "change": -7.81,
-      "changePct": -4.06,
-      "date": "2026-12-24"
-    },
-    "DIS": {
-      "symbol": "DIS",
-      "name": "Walt Disney Co.",
-      "currency": "USD",
-      "price": 136.27,
-      "change": 9.9,
-      "changePct": 7.83,
-      "date": "2026-12-24"
-    },
-    "QQQ": {
-      "symbol": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "currency": "USD",
-      "price": 680.84,
-      "change": 13.45,
-      "changePct": 2.02,
+      "price": 740.23,
+      "change": 21.09,
+      "changePct": 2.93,
       "date": "2026-12-24"
     },
     "SIE": {
@@ -261,6 +252,24 @@
       "changePct": 7.33,
       "date": "2026-12-23"
     },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "currency": "USD",
+      "price": 680.84,
+      "change": 13.45,
+      "changePct": 2.02,
+      "date": "2026-12-24"
+    },
+    "DIS": {
+      "symbol": "DIS",
+      "name": "Walt Disney Co.",
+      "currency": "USD",
+      "price": 136.27,
+      "change": 9.9,
+      "changePct": 7.83,
+      "date": "2026-12-24"
+    },
     "MC": {
       "symbol": "MC",
       "name": "LVMH",
@@ -268,15 +277,6 @@
       "price": 373.2,
       "change": 5.15,
       "changePct": 1.4,
-      "date": "2026-12-24"
-    },
-    "KO": {
-      "symbol": "KO",
-      "name": "Coca-Cola Co.",
-      "currency": "USD",
-      "price": 94.07,
-      "change": 1.28,
-      "changePct": 1.38,
       "date": "2026-12-24"
     }
   }
